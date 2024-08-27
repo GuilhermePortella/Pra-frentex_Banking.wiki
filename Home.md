@@ -1,1 +1,1 @@
-Welcome to the Pra-frentex_Banking wiki!
+Welcome to the Pra frentex Banking wiki!
